@@ -22,7 +22,7 @@ clean-targets:
 models:
   jornada_de_dados:
     bronze:
-      +materialized: view
+      +materialized: table
       +schema: bronze
       +tags: ["bronze", "raw"]
       +meta:
